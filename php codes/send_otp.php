@@ -10,7 +10,7 @@ if(isset($_POST['email'])){
     $_SESSION['otp'] = $otp;
     $_SESSION['otp_email'] = $email;
 
-    $subject = "Your OTP Code - Vinayak Footwear";
+    $subject = "Your OTP Code - ";
     $message = "Your OTP is: " . $otp;
     $headers = "From: no-reply@vinayak.com";
 
