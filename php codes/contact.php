@@ -37,25 +37,25 @@
                         <i class="fas fa-envelope"></i>
                         <div>
                             <strong>Email</strong>
-                            <p>vinayak0077830@gmail.com</p>
+                            <p>v</p>
                         </div>
                     </div>
                     <div class="contact-info-item">
                         <i class="fas fa-phone"></i>
                         <div>
                             <strong>Phone</strong>
-                            <p>+91-9892373300</p>
+                            <p>+91-9892</p>
                         </div>
                     </div>
                     <div class="contact-info-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
                             <strong>Address</strong>
-                            <p>Shop No 2, Jai Laxmi Narayan Chs Ltd, Gopal Krishna Gokhale Road, Mulund East Mumbai - 400081</p>
+                            <p>abc</p>
                         </div>
                     </div>
                     <div class="contact-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.566744449487!2d72.9568!3d19.1715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDEwJzE4LjYiTiA3MkKwNTcnMjEuNCJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                        <iframe src="" allowfullscreen="" loading="lazy"></iframe>
                     </div>
                 </div>
             </div>
